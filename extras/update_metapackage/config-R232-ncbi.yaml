@@ -14,7 +14,7 @@ gtdb_genome_reps: /work/microbiome/db/gtdb/gtdb_release232/genomic_files_reps/gt
 # -c the weebill database is built at, and so also the -c reads are sketched at.
 weebill_c: 100
 gtdb_bac_tax: /work/microbiome/msingle/mess/239_R232_ncbi_taxonomy/bac120_taxonomy_r232_ncbi_names.tsv
-gtdb_arc_tax: /work/microbiome/msingle/mess/239_R232_ncbi_taxonomy/ar53_taxonomy_r232_nbci_names.tsv
+gtdb_arc_tax: /work/microbiome/msingle/mess/239_R232_ncbi_taxonomy/ar53_taxonomy_r232_ncbi_names.tsv
 pfams: /work/microbiome/msingle/sam/HMMs/Pfam
 tigrfams: /work/microbiome/msingle/sam/HMMs/TIGRfams.HMM
 uniprot_seq: /work/microbiome/msingle/mess/214_R232_renew/uniprot_sprot.fa
